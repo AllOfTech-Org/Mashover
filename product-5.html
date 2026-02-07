@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cuban Collar Shirt — Mashover</title>
+  <meta name="description" content="Cuban collar shirt. Casual short-sleeved button-down, off-white/beige. Order at Mashover." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Mashover Home">
+        <img src="images/logo.jpg" alt="Mashover" class="logo-img" />
+        <span class="logo-text">Mashover</span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#new-collection">New Collection</a></li>
+          <li><a href="index.html#new-collection">My Products</a></li>
+          <li><a href="index.html#about">About Me</a></li>
+          <li><a href="index.html#contact">Contact Me</a></li>
+          <li><a href="index.html#contact" class="cart-link" id="header-cart-link" title="View cart">Cart <span class="cart-count" id="header-cart-count">0</span></a></li>
+          <li><a href="index.html#contact" class="btn-contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="product-page">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="index.html#new-collection">Products</a>
+        <span class="breadcrumb-sep">/</span>
+        <span>Cuban Collar Shirt</span>
+      </nav>
+
+      <div class="product-detail">
+        <div class="product-detail-gallery">
+          <div class="product-detail-image">
+            <img src="images/product 1.png" alt="Cuban Collar Shirt - off-white/beige" />
+          </div>
+        </div>
+
+        <div class="product-detail-info">
+          <span class="product-detail-label">Half Sleeve Shirts</span>
+          <h1 class="product-detail-title">Cuban Collar Shirt</h1>
+          <p class="product-detail-price">998 tk</p>
+          <p class="product-detail-desc">
+            Casual short-sleeved button-down in off-white/beige. Open Cuban collar, soft textured fabric. Perfect for warm days—where comfort meets style.
+          </p>
+
+          <dl class="product-detail-specs">
+            <dt>Fabric</dt>
+            <dd>Soft cotton blend with subtle texture</dd>
+            <dt>Fit</dt>
+            <dd>Regular fit, easy movement</dd>
+            <dt>Collar</dt>
+            <dd>Cuban / camp collar</dd>
+            <dt>Care</dt>
+            <dd>Machine wash cold, tumble dry low</dd>
+          </dl>
+
+          <div class="product-size-wrap">
+            <label class="product-size-label">Size</label>
+            <div class="product-size-options" role="group" aria-label="Choose size">
+              <input type="radio" name="size" id="size-s" value="S" />
+              <label for="size-s">S</label>
+              <input type="radio" name="size" id="size-m" value="M" checked />
+              <label for="size-m">M</label>
+              <input type="radio" name="size" id="size-l" value="L" />
+              <label for="size-l">L</label>
+              <input type="radio" name="size" id="size-xl" value="XL" />
+              <label for="size-xl">XL</label>
+            </div>
+          </div>
+
+          <div class="product-detail-actions">
+            <button type="button" class="btn btn-primary btn-large btn-add-cart" data-product-id="5" data-product-name="Cuban Collar Shirt" data-product-price="998">
+              Add to Cart
+            </button>
+            <a href="https://wa.me/8801943734061" class="btn btn-outline btn-large" target="_blank" rel="noopener">Order (WhatsApp)</a>
+            <p class="product-detail-note">Choose your size and add to cart, or go to Contact to place your order.</p>
+          </div>
+
+          <div class="product-detail-features">
+            <span>✓ Safe shopping</span>
+            <span>✓ Fast shipping</span>
+            <span>✓ Satisfaction guarantee</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <img src="images/logo.jpg" alt="Mashover" class="logo-img" />
+          <span class="logo-text">Mashover</span>
+        </a>
+        <p>Where Comfort Meets Style</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#new-collection">Products</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact Us</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Mashover. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
